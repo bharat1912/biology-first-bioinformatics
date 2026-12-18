@@ -79,7 +79,7 @@ The collection comprises eleven Pixi ecosystems, including Discoveryflow, with t
 
 | No. | Pixi ecosystem                           | Biological purpose                                                      | Status                                        |
 |-----|------------------------------------------|-------------------------------------------------------------------------|-----------------------------------------------|
-| 1   | [discoveryflow](https://github.com/bharat1912/discoveryflow) | Literature and public-data discovery; review of metadata and accessions | Public; initial version v0.5.0 |
+| 1   | [discoveryflow](https://github.com/bharat1912/discoveryflow) | Literature and public-data discovery; review of metadata and accessions | Public; v0.5.0 · [Zenodo DOI](https://doi.org/10.5281/zenodo.25369209) |
 | 2   | [taxonomy_bundle](https://github.com/bharat1912/taxonomy_bundle) (proposed: taxonomyflow) | Genome assembly, quality control, taxonomy, annotation and phylogeny    | Public; being updated                         |
 | 3   | mycoflow (proposed: magflow)             | Metagenomic assembly, binning and MAG recovery                          | In development                                |
 | 4   | viriflow                                 | Viral genomics, viral MAGs and phage studies                            | In preparation                                |

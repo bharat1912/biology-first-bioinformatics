@@ -2,7 +2,7 @@
 
 **A collection of Pixi ecosystems that start from the biological question**
 
-> **Status (November 2026): under construction.** The collection is released one ecosystem at a time, after each has been reviewed and tested, and the documentation is still being improved. The ecosystem table below shows where each one stands. Every project starts with **discoveryflow**. Please look at this page and the repositories on GitHub from time to time to see what has changed. To be told when something is released, use **Watch → Custom → Releases** on a repository, and read its `CHANGELOG.md`.
+> **Status (December 2026): under construction.** The collection is released one ecosystem at a time, after each has been reviewed and tested, and the documentation is still being improved. The ecosystem table below shows where each one stands. [Discoveryflow](https://github.com/bharat1912/discoveryflow) is now public (v0.5.0) and is the recommended starting point for discovering published evidence and public molecular data. Please look at this page and the repositories on GitHub from time to time to see what has changed. To be told when something is released, use **Watch → Custom → Releases** on a repository, and read its `CHANGELOG.md`.
 
 ## Why I built this
 
@@ -53,11 +53,11 @@ The **Command–Comprehend–Curate–Verify (CCCV)** cycle is a discipline that
 - **Curate:** select and evaluate the evidence.
 - **Verify:** check the records, decisions and outputs before moving on.
 
-CCCV is the method that organises every ecosystem in this collection, and discoveryflow shows it as a loop (see Figure 2 in discoveryflow’s README). It does not guarantee that any later scientific analysis will be correct. The tools used to approach the next mountain will change, but asking good biological questions, understanding data, critically evaluating evidence and verifying the results will remain essential regardless of the computational technology employed.
+CCCV is the method that organises every ecosystem in this collection, and discoveryflow shows it as a loop (see Figure 1 in the [Discoveryflow README](https://github.com/bharat1912/discoveryflow)). It does not guarantee that any later scientific analysis will be correct. The tools used to approach the next mountain will change, but asking good biological questions, understanding data, critically evaluating evidence and verifying the results will remain essential regardless of the computational technology employed.
 
 ### Discoveryflow: the first practical gateway
 
-Discoveryflow is the **mandatory discovery gateway** of the biology-first framework. Every project, and every subproject, begins here. The reason is simple. Before any laboratory work, and before spending time on analysis, a biologist needs to know where the science currently stands: what has been published, what data already exist, and whether they are good enough to build on. Discoveryflow is also a gentle way to gain experience with search and discovery tools, because it explains each step as you take it.
+[Discoveryflow](https://github.com/bharat1912/discoveryflow) is the **recommended discovery gateway** of the biology-first framework. Biologists can also use the other ecosystems independently when they already have suitable data. The reason is simple. Before any laboratory work, and before spending time on analysis, a biologist needs to know where the science currently stands: what has been published, what data already exist, and whether they are good enough to build on. Discoveryflow is also a gentle way to gain experience with search and discovery tools, because it explains each step as you take it.
 
 You start from a site or environment, an organism or strain, or a publication DOI. Discoveryflow helps you find the published evidence, identify the deposited data and their accession numbers, compare the metadata, record your decisions, and prepare the approved references and dataset identifiers for the next stage. It does **not** assemble genomes or carry out downstream biological analyses.
 
@@ -75,11 +75,11 @@ Pixi provides the computational infrastructure, the ecosystem workflows connect 
 
 ## The ecosystems
 
-The collection comprises eleven Pixi ecosystems, including Discoveryflow, with ten additional ecosystems for downstream biological analyses. There is also a separate, **optional teaching repository**, annotation-demo, and a non-Pixi supporting pipeline, oma_pipeline. Together these make thirteen entries in the GitHub inventory, but annotation-demo is **not a required step or an additional production ecosystem**. The table below identifies each repository’s biological purpose and current development status. Every biological project starts with Discoveryflow.
+The collection comprises eleven Pixi ecosystems, including Discoveryflow, with ten additional ecosystems for downstream biological analyses. There is also a separate, **optional teaching repository**, annotation-demo, and a non-Pixi supporting pipeline, oma_pipeline. Together these make thirteen entries in the GitHub inventory, but annotation-demo is **not a required step or an additional production ecosystem**. The table below identifies each repository’s biological purpose and current development status. Discoveryflow is recommended for literature and public-data discovery; downstream ecosystems can also be used independently.
 
 | No. | Pixi ecosystem                           | Biological purpose                                                      | Status                                        |
 |-----|------------------------------------------|-------------------------------------------------------------------------|-----------------------------------------------|
-| 1   | discoveryflow                            | Literature and public-data discovery; review of metadata and accessions | Local development; GitHub publication pending |
+| 1   | [discoveryflow](https://github.com/bharat1912/discoveryflow) | Literature and public-data discovery; review of metadata and accessions | Public; initial version v0.5.0 |
 | 2   | [taxonomy_bundle](https://github.com/bharat1912/taxonomy_bundle) (proposed: taxonomyflow) | Genome assembly, quality control, taxonomy, annotation and phylogeny    | Public; being updated                         |
 | 3   | mycoflow (proposed: magflow)             | Metagenomic assembly, binning and MAG recovery                          | In development                                |
 | 4   | viriflow                                 | Viral genomics, viral MAGs and phage studies                            | In preparation                                |
@@ -102,8 +102,8 @@ Setting this up takes time, and nobody should expect to master it in a weekend. 
 
 1.  **Optional: learn how Pixi handles incompatible dependencies.** If you would like a hands-on introduction before using the larger ecosystems, run [annotation-demo](https://github.com/bharat1912/annotation-demo). In one `pixi.toml`, it isolates Prokka (Python 3.10) from Bakta (Python 3.12), retrieves an *E. coli* reference genome, and lets you annotate it either step by step or through Snakemake. This is a **separate learning exercise, not a requirement for Discoveryflow**. Although modest in scope, the documented Bakta light database download is approximately 1.34 GB.
 
-2.  **Begin your biological project with Discoveryflow.** Every project begins there. It asks about your organism, habitat or paper, searches the literature and the public data archives, and helps you decide what is worth keeping before you spend time on any analysis. Its README explains each step and has worked examples.
-3.  **Add one analysis ecosystem** that fits your question, once discoveryflow has shown you what already exists.
+2.  **Begin discovery with Discoveryflow.** It is the recommended starting point when you need to discover literature and public datasets. It asks about your organism, habitat or paper, searches the literature and the public data archives, and helps you decide what is worth keeping before you spend time on any analysis. Its README explains each step and has worked examples.
+3.  **Add one analysis ecosystem** that fits your question, after discovery or directly if you already have suitable data.
 4.  **Combine ecosystems** and share the reference databases between them, when you are ready.
 
 ## How the documentation is written
@@ -130,7 +130,7 @@ You need a 64-bit Linux computer with an internet connection. The collection was
 
 If you are new to Linux, Ubuntu is the most beginner-friendly distribution, with free tutorials at https://ubuntu.com/tutorials. Installing Ubuntu replaces your existing operating system unless you set up a dual boot, so back up your files first, and use a dedicated computer if you can.
 
-A first project needs about 16 GB of memory and a few tens of gigabytes of free disk space. The reference databases that some ecosystems use are much larger: the reference databases used so far take about 130 to 150 GB in total. This will grow as the databases themselves grow and as more are added, so plan for a large disk if you are seriously considering using the pixi ecosystems. Discoveryflow, which every project starts with, needs no reference databases, so you can begin straight away.
+A first project needs about 16 GB of memory and a few tens of gigabytes of free disk space. The reference databases that some ecosystems use are much larger: the reference databases used so far take about 130 to 150 GB in total. This will grow as the databases themselves grow and as more are added, so plan for a large disk if you are seriously considering using the pixi ecosystems. Discoveryflow, the recommended discovery starting point, needs no reference databases, so you can begin straight away.
 
 You will type commands in a **terminal**, a window in which you type instructions. Copy a command from this page, paste it into the terminal and press **Enter**. Do not type the `<` and `>` signs. Where you see `<something>`, replace it with your own value.
 
@@ -230,7 +230,17 @@ pixi install
 
 If you chose a different SOFTWARE directory, replace `~/software` accordingly. Each ecosystem keeps its own `pixi.toml`, `pixi.lock` and isolated Pixi environments; **the ecosystems do not all have to share one Pixi environment**. Follow each repository's README for its exact environment, task and verification commands. `pixi install` prepares the default environment; additional named environments may be installed or invoked as documented by that ecosystem.
 
-**Discoveryflow is intended to be the first stage of every biological project.** Its installation instructions will be provided when the Discoveryflow repository is published; do not attempt to clone an unpublished repository from a placeholder address.
+**Discoveryflow is now public (v0.5.0).** Install it in your chosen software directory and follow its [README](https://github.com/bharat1912/discoveryflow) and worked investigations. Use the project location selected during the central installation. For example:
+
+```bash
+cd ~/software
+git clone https://github.com/bharat1912/discoveryflow.git
+cd discoveryflow
+pixi install
+pixi task list
+```
+
+Follow the Discoveryflow README for additional named environments and the current Wizard task (`pixi run discovery-wizard-v326`). The other analytical ecosystems remain independently usable.
 
 ### Reference databases: download once, share
 
